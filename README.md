@@ -2,7 +2,8 @@
 
 > The power is gone, the pens are open, and something patient is stalking you through the station. Dinosaur survival horror in the browser.
 
-A night on a dinosaur island. The small ones nip at your ankles, the raptor stalks you from room to room, and the only rifle is locked away.
+A night on a dinosaur island. The small ones nip at your ankles, the raptor hunts you by sight and sound, and the only rifle is locked away.
+Keep your light off and walk softly, hide, throw a flare to draw it off. It can always be heard before it comes, so wear headphones.
 Get the power back, get the rifle, and be on the jetty at first light. About ten to fifteen minutes. Contains blood and horror.
 
 **Play it at https://demidummy.github.io/feeding-hours/** (desktop browser, a real graphics card, mouse and keyboard or a gamepad. The
